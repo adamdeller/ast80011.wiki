@@ -13,3 +13,4 @@ Could include an option for Monte Carlo (random) selection of initial parameters
 # The GI module
 
 # The SD module
+* An automated check at job submission time that compares the integration timestep to the orbital period of the shortest planet and pops up a warning if numerical instabilities might be expected.
